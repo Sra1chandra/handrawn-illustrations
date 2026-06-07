@@ -1,0 +1,6 @@
+interface:
+  display_name: "Handrawn Illustrations"
+  short_description: "Generate absurd, clean inline article illustrations with the Ink IP"
+  default_prompt: "Use $handrawn-illustrations to design and generate a few Ink-style hand-drawn inline illustrations for this article."
+policy:
+  allow_implicit_invocation: true
